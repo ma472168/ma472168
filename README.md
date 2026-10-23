@@ -38,11 +38,17 @@ Tributo;
 
 
 ## 🎵 odio los wrapped
+<!--
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=21twadhzytfno34khj6cv6ciq&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=21twadhzytfno34khj6cv6ciq&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=true&mode=dark&bar_color=53b14f&bar_color_cover=false" height="150" alt="spotify-profile"/>
   </a>
   <img src="https://spotify-recently-played-readme.vercel.app/api?user=21twadhzytfno34khj6cv6ciq" height="400" alt="recently-played"/>
+</p>
+-->
+<p align="center">
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=21twadhzytfno34khj6cv6ciq">
+  </a>
 </p>
 
 ## 🌐 social links & profiles
