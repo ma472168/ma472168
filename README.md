@@ -47,7 +47,7 @@ Tributo;
 </p>
 -->
 <p align="center">
-    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=21twadhzytfno34khj6cv6ciq">
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=21twadhzytfno34khj6cv6ciq&theme=spotify&count=10&width=670&radius=20">
   </a>
 </p>
 
