@@ -51,6 +51,11 @@ Tributo;
   </a>
 </p>
 
+## soy faker bro
+
+<!--LOL_START-->
+<!--LOL_END-->
+
 ## 🌐 social links & profiles
 
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ma472168)
