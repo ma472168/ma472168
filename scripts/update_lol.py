@@ -41,7 +41,7 @@ APEX = {"MASTER", "GRANDMASTER", "CHALLENGER"}  # no tienen división
 
 ICON_URL = (
     "https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/"
-    "global/default/images/ranked-mini-regalia/{tier}.png"
+    "global/default/images/ranked-mini-crests/{tier}.svg"
 )
 
 
