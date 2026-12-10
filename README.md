@@ -55,7 +55,7 @@ Tributo;
 
 <!--LOL_START-->
 <table><tr>
-<td><img src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-regalia/emerald.png" width="90" alt="Esmeralda"></td>
+<td><img src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/emerald.svg" width="90" alt="Esmeralda"></td>
 <td>
 <b>Esmeralda 1</b> · 19 LP<br>
 94V 71D · 57% victorias<br>
