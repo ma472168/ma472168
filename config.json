@@ -1,5 +1,7 @@
 {
   "riot_id": "xenredda#meow",
   "region": "LAN",
-  "queue": "solo"
+  "queue": "solo",
+  "recent_matches": 20,
+  "last_games": 3
 }
