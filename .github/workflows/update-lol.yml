@@ -23,7 +23,7 @@ jobs:
       - name: Generar tarjeta
         env:
           RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
-        run: python update_rank.py
+        run: python scripts/update_rank.py
 
       - name: Guardar cambios
         run: |
