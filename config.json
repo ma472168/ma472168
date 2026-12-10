@@ -1,7 +1,14 @@
 {
   "riot_id": "xenredda#meow",
   "region": "LAN",
-  "queue": "solo",
   "recent_matches": 20,
-  "last_games": 3
+  "last_games": 5,
+  "peak": {
+    "solo": ["Esmeralda 1", 41],
+    "flex": ["Platino 1", 32]
+  },
+  "history": {
+    "solo": [["S2025", "Oro 4", 56], ["S2024 S3", "Plata 3", 65], ["S2024 S2", "Bronce 1", 85], ["S2023 S2", "Bronce 4", 0], ["S2023 S1", "Bronce 3", 97]],
+    "flex": [["S2025", "Plata 2", 42], ["S2024 S3", "Plata 4", 89], ["S2024 S2", "Plata 2", 70], ["S2024 S1", "Plata 3", 72], ["S2023 S2", "Plata 4", 0]]
+  }
 }
