@@ -1,17 +1,10 @@
 name: Actualizar rango de LoL
 
 on:
-  # Se ejecuta solo cada 6 horas
   schedule:
-    - cron: "0 */6 * * *"
-  # Te deja ejecutarlo a mano con un botón (pestaña Actions)
+    - cron: "0 */6 * * *"   # cada 6 horas
   workflow_dispatch:
-  # Se ejecuta cuando cambias tu config.json
-  push:
-    paths:
-      - "config.json"
 
-# Permiso para que el robot pueda guardar cambios en tu README
 permissions:
   contents: write
 
@@ -19,31 +12,23 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - name: Descargar el repo
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Instalar Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Instalar dependencias
-        run: pip install requests
+      - run: pip install requests pillow
 
-      - name: Consultar a Riot y actualizar README
-        run: python scripts/update_lol.py
+      - name: Generar tarjeta
         env:
           RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
+        run: python update_rank.py
 
-      - name: Guardar cambios (solo si tu rango cambió)
+      - name: Guardar cambios
         run: |
-          if git diff --quiet README.md; then
-            echo "Sin cambios, nada que guardar."
-          else
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md
-            git commit -m "Actualizar rango de LoL"
-            git add README.md lol-card.svg
-            git push
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md lol-card.svg
+          git diff --cached --quiet || git commit -m "Actualizar tarjeta de LoL"
+          git push
