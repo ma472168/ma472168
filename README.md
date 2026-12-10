@@ -62,6 +62,21 @@ Tributo;
 <sub>xenredda#meow · LAN · Solo/Dúo</sub>
 </td>
 </tr></table>
+
+<b>Últimas 19 partidas</b> · 11V 8D (58%) · 0.9 / 5.3 / 16.8 · <b>3.36:1 KDA</b> · 53% participación en kills
+
+<table>
+<tr><th colspan="2" align="left">Campeones recientes</th><th>Victorias</th><th>KDA</th></tr>
+<tr><td><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Milio.png" width="32" alt="Milio"></td><td>Milio</td><td>61% (11V / 7D)</td><td>3.64:1 KDA</td></tr>
+<tr><td><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Lulu.png" width="32" alt="Lulu"></td><td>Lulu</td><td>0% (0V / 1D)</td><td>0.80:1 KDA</td></tr>
+</table>
+
+<table>
+<tr><th colspan="2" align="left">Últimas partidas</th><th>Resultado</th><th>K / D / A</th><th>Duración</th><th>Fecha (UTC)</th></tr>
+<tr><td><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Milio.png" width="32" alt="Milio"></td><td>Milio</td><td>🔴 Derrota</td><td>0 / 6 / 7</td><td>30:15</td><td>20/11/2026</td></tr>
+<tr><td><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Lulu.png" width="32" alt="Lulu"></td><td>Lulu</td><td>🔴 Derrota</td><td>0 / 10 / 8</td><td>30:18</td><td>20/11/2026</td></tr>
+<tr><td><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Milio.png" width="32" alt="Milio"></td><td>Milio</td><td>🟢 Victoria</td><td>1 / 1 / 17</td><td>26:15</td><td>11/11/2026</td></tr>
+</table>
 <!--LOL_END-->
 
 ## 🌐 social links & profiles
