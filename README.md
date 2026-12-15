@@ -57,6 +57,10 @@ Tributo;
 <p align="center"><img src="./lol-card.svg" width="900" alt="Mi perfil de League of Legends"></p>
 <!--LOL_END-->
 
+## puro pinche cepece (club de programación competitiva)
+<!-- CPC:START -->
+<!-- CPC:END -->
+
 ## 🌐 social links & profiles
 
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ma472168)
