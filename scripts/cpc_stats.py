@@ -180,8 +180,8 @@ def tarjeta(usuario, envios, problemas, propios):
     s.append(linea(594))
 
     # Últimos 5 envíos
-    s.append(titulo(40, 626, "Últimos 5 envíos"))
-    recientes = sorted(envios, key=lambda e: e.get("date") or "", reverse=True)[:5]
+    s.append(titulo(40, 626, "Últimos 4 envíos"))
+    recientes = sorted(envios, key=lambda e: e.get("date") or "", reverse=True)[:4]
     for i, e in enumerate(recientes):
         y = 658 + i * 30
         res = e.get("result") or "..."
