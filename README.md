@@ -59,6 +59,93 @@ Tributo;
 
 ## puro pinche cepece (club de programación competitiva)
 <!-- CPC:START -->
+### CPC Judge · xenredda
+
+| Puntos | Performance points | Resueltos | Rating | Rango | Concursos | ID |
+|---|---|---|---|---|---|---|
+| 1700 | 1178.698 | 17 | - | user | 1 | 76 |
+
+**Organizaciones:** UAEHA, UAEHE
+
+#### Envíos: 138 · Aceptados: 67%
+
+| Veredicto | Envíos | % |
+|---|---|---|
+| AC | 93 | 67.4% |
+| WA | 25 | 18.1% |
+| CE | 11 | 8.0% |
+| IR | 8 | 5.8% |
+| AB | 1 | 0.7% |
+
+| Lenguaje | Envíos |
+|---|---|
+| CPP20 | 71 |
+| PY3 | 53 |
+| CPP14 | 8 |
+| CPP17 | 2 |
+| JAVA8 | 2 |
+| CPP11 | 1 |
+| AWK | 1 |
+
+#### Últimos envíos
+
+| Fecha | Problema | Lenguaje | Resultado | Puntos | Tiempo (s) | Memoria (KB) |
+|---|---|---|---|---|---|---|
+| 2026-12-11 | d26n3p05 | CPP20 | AC | 3 | 0.048 | 2032 |
+| 2026-12-11 | 1543 | PY3 | WA | 0 | 0.811 | 10484 |
+| 2026-12-11 | 1543 | PY3 | WA | 0 | 0.818 | 10484 |
+| 2026-12-05 | d26n4p05 | PY3 | AC | 100 | 0.388 | 10560 |
+| 2026-12-05 | d26n4p05 | PY3 | IR | 0 | 0.396 | 10948 |
+| 2026-12-05 | d26n4p05 | PY3 | IR | 0 | 0.397 | 10944 |
+| 2026-12-05 | d26n4p04 | PY3 | AC | 100 | 0.397 | 10556 |
+| 2026-12-05 | descartado100 | CPP20 | AC | 100 | 0.004 | 1112 |
+| 2026-12-05 | descartado100 | PY3 | AC | 100 | 0.037 | 10444 |
+| 2026-12-05 | d26n4p01 | PY3 | AC | 100 | 0.053 | 10444 |
+
+#### Concursos
+
+| Concurso | Puntaje | Tiempo acumulado | Rating | Rating bruto | Performance |
+|---|---|---|---|---|---|
+| Campamento Primavera 2026. Concurso apertura (básico) | 0 | 0 | - | - | - |
+
+**Participaciones:** 2 (virtuales: 2)
+
+#### Resueltos por categoría
+
+| Categoría | Problemas |
+|---|---|
+| Mátematicas | 6 |
+| Condicionales | 4 |
+| Entrada y Salida de Datos | 2 |
+| String | 2 |
+| Implementación | 2 |
+| Ciclos | 2 |
+| Búsqueda Binaria | 1 |
+
+<details>
+<summary>Problemas resueltos (17)</summary>
+
+| Código | Nombre | Grupo | Puntos |
+|---|---|---|---|
+| amasb | Suma de A + B | Fundamentos de Programación | 100 |
+| aprobadoreprobado | Aprobado o Reprobado | Fundamentos de Programación | 100 |
+| xpocetabril2025a | Soñé que era una mariposa | Concursos de XPOCET | 100 |
+| saludandoatodos | 26P1D1. Saludando a todos | Concursos de Campamento: Básico | 100 |
+| queremoscalavera | D13O25. ¡Queremos calavera! | Concursos de Campamento: Básico | 100 |
+| aguinaldos | Aguinaldos a la Distancia | otros | 100 |
+| sonidera | La Cumbia Sonidera | otros | 100 |
+| entrarono | ¿Y si no entramos? | otros | 100 |
+| dietaforaneo | Dieta del Foráneo | otros | 100 |
+| plato | 26P1D4. Plato | Concursos de Campamento: Básico | 100 |
+| plantita | 26P2D1. Plantita | Concursos de Campamento: Básico | 100 |
+| floresquesesuman | 26P1D3. Flores que se suman | Concursos de Campamento: Básico | 100 |
+| aguitadelimonvs67 | 26P1D5. Agüita de limón vs sixseven sixseven | Concursos de Campamento: Básico | 100 |
+| diosnoshaabandonado | 26P1D2. dios nos ha abandonado | Concursos de Campamento: Básico | 100 |
+| noloentenderias | 26P2D3. no lo entenderias, es aesthetic | Concursos de Campamento: Básico | 100 |
+| vuela | 26P2D2. Vuela | Concursos de Campamento: Básico | 100 |
+| cerdita | J. cerdita | Concursos de Campamento: Cierre | 100 |
+
+</details>
 <!-- CPC:END -->
 
 ## 🌐 social links & profiles
