@@ -3,13 +3,16 @@ import json
 import math
 import os
 import time
-import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
 from xml.sax.saxutils import escape
 
 SALIDA = "cpc-card.svg"
+
+# Los CÓDIGOS de los problemas que subiste (lo que va al final de su URL:
+# cpcjudge.com/problem/CODIGO). Ejemplo: ["sumagatos", "laberinto"]
+MIS_PROBLEMAS = ["cerdita","d26n4p01","d26n4p03","d26n4p04","d26n2p22","d26n2p21","d26n2p20","d26n2p17","d26n2p13","d26n2p12","d26n2p11","d26n2p08","diosnoshaabandonado","entrarono","noloentenderias","sonidera","aguinaldos"]
 MAX_PAGINAS = 100
 
 AZUL, AMARILLO, ROJO, MARINO = "#1CA0D2", "#F8BA03", "#D21E1E", "#0A0E46"
@@ -51,19 +54,8 @@ def lista(url):
         pagina += 1
 
 
-def mis_problemas(base, usuario, problemas):
-    """Problemas donde apareces como autor (la API solo lo dice uno por uno)."""
-    propios = []
-    for codigo, p in problemas.items():
-        try:
-            detalle = pedir(f"{base}/problem/{urllib.parse.quote(codigo)}")["object"]
-        except urllib.error.HTTPError as e:
-            if e.code in (403, 404):  # problema sin acceso: se omite
-                continue
-            raise
-        if usuario in (detalle.get("authors") or []):
-            propios.append(p.get("name") or codigo)
-    return propios
+def mis_problemas(problemas):
+    return [problemas.get(codigo, {}).get("name") or codigo for codigo in MIS_PROBLEMAS]
 
 
 def num(valor):
@@ -190,7 +182,7 @@ def tarjeta(usuario, envios, problemas, propios):
 
     # Problemas que subiste
     s.append(linea(776))
-    s.append(titulo(40, 808, f"Problemas que he hecho :) ({len(propios)})"))
+    s.append(titulo(40, 808, f"Problemas que hecho para CPC :) ({len(propios)})"))
     for i, nombre in enumerate(visibles):
         x, y = 40 + (i % 2) * 370, 840 + (i // 2) * 26
         s.append(f'<circle cx="{x + 6}" cy="{y - 4}" r="4" fill="{(AZUL, AMARILLO, ROJO)[i % 3]}"/>')
@@ -211,7 +203,7 @@ def main():
     filtro = urllib.parse.urlencode({"user": usuario["username"]})
     envios = lista(f"{base}/submissions?{filtro}")
     problemas = {p["code"]: p for p in lista(f"{base}/problems")}
-    propios = mis_problemas(base, usuario["username"], problemas)
+    propios = mis_problemas(problemas)
     with open(SALIDA, "w", encoding="utf-8") as f:
         f.write(tarjeta(usuario, envios, problemas, propios))
 
