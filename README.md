@@ -54,7 +54,6 @@ Tributo;
 ## soy faker bro
 
 <!--LOL_START-->
-<p align="center"><img src="./lol-card.svg" width="900" alt="Mi perfil de League of Legends"></p>
 <p align="center">
     <a href="https://op.gg/es/lol/summoners/lan/xenredda-meow">
         <img src="./lol-card.svg" width="900" alt="Mi perfil de League of Legends">
