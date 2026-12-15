@@ -81,7 +81,7 @@ MX_TZ = timezone(timedelta(hours=-6))
 DD = "https://ddragon.leagueoflegends.com"
 CREST_URL = (
     "https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/"
-    "global/default/images/ranked-mini-crests/{tier}.svg"
+    "global/default/images/ranked-emblem/emblem-{tier}.png"
 )
 ICON_FIXES = {"FiddleSticks": "Fiddlesticks"}
 CARD_FILE = "lol-card.svg"
@@ -223,6 +223,10 @@ def data_uri(url, size):
             mime = "image/svg+xml"
         elif Image:
             img = Image.open(io.BytesIO(raw)).convert("RGBA")
+            if "/images/ranked-emblem/emblem-" in url:
+                bounds = img.getchannel("A").getbbox()
+                if bounds:
+                    img = img.crop(bounds)
             img.thumbnail((size * 2, size * 2))
             out = io.BytesIO()
             img.save(out, "PNG", optimize=True)
@@ -303,7 +307,7 @@ def rank_panel(y, title, entry, peak, history):
         wins, losses = entry["wins"], entry["losses"]
         wr = round(wins / max(1, wins + losses) * 100)
         out += [
-            image(CREST_URL.format(tier=tier.lower()), 19, y + 52, 48, 0),
+            image(CREST_URL.format(tier=tier.lower()), 11, y + 44, 64, 0),
             text(84, y + 73, TIERS_ES.get(tier, tier.title()) + division, 17, bold=True),
             text(84, y + 92, f"{entry['leaguePoints']} LP", 12, MUTED),
             text(258, y + 73, f"{wins}V {losses}D", 11, MUTED, anchor="end"),
@@ -317,7 +321,8 @@ def rank_panel(y, title, entry, peak, history):
         label, lp = peak
         tier = TIERS_EN.get(label.split()[0].lower(), "emerald")
         out += [
-            image(CREST_URL.format(tier=tier), 29, cur, 30, 0),
+            f'<circle cx="43" cy="{cur + 15}" r="22" fill="{HEAD}"/>',
+            image(CREST_URL.format(tier=tier), 24, cur - 4, 38, 0),
             text(84, cur + 13, label, 13, bold=True),
             text(84, cur + 30, f"{lp} LP", 11, MUTED),
             rect(184, cur + 7, 74, 18, BLUE, 9),
@@ -336,7 +341,7 @@ def rank_panel(y, title, entry, peak, history):
             tier = TIERS_EN.get(label.split()[0].lower(), "iron")
             out += [
                 text(12, row + 13, season, 10, MUTED),
-                image(CREST_URL.format(tier=tier), 100, row + 2, 14, 0),
+                image(CREST_URL.format(tier=tier), 96, row - 2, 22, 0),
                 text(120, row + 13, label, 11),
                 text(258, row + 13, lp, 11, MUTED, anchor="end"),
             ]
