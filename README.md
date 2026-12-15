@@ -55,6 +55,11 @@ Tributo;
 
 <!--LOL_START-->
 <p align="center"><img src="./lol-card.svg" width="900" alt="Mi perfil de League of Legends"></p>
+<p align="center">
+    <a href="https://op.gg/es/lol/summoners/lan/xenredda-meow">
+        <img src="./lol-card.svg" width="900" alt="Mi perfil de League of Legends">
+    </a>
+</p>
 <!--LOL_END-->
 
 ## puro pinche cepece (club de programación competitiva)
