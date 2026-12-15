@@ -18,7 +18,7 @@ jobs:
         env:
           CPC_API_URL: ${{ secrets.CPC_API_URL }}
           CPC_API_KEY: ${{ secrets.CPC_API_KEY }}
-        run: python3 cpc_stats.py
+        run: python3 scripts/cpc_stats.py
 
       - name: Guardar cambios
         run: |
