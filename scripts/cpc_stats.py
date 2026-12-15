@@ -12,7 +12,17 @@ SALIDA = "cpc-card.svg"
 
 # Los CÓDIGOS de los problemas que subiste (lo que va al final de su URL:
 # cpcjudge.com/problem/CODIGO). Ejemplo: ["sumagatos", "laberinto"]
-MIS_PROBLEMAS = ["cerdita","d26n4p01","d26n4p03","d26n4p04","d26n2p22","d26n2p21","d26n2p20","d26n2p17","d26n2p13","d26n2p12","d26n2p11","d26n2p08","diosnoshaabandonado","entrarono","noloentenderias","sonidera","aguinaldos"]
+MIS_PROBLEMAS = ["cerdita","d26n4p01",
+                 "d26n4p03","descartado100","d26n2p22","descartado11","d26n2p20","d26n2p13",
+                 "d26n2p13","d26n2p12","d26n2p11","d26n2p08",
+                 "diosnoshaabandonado","entrarono","noloentenderias",
+                 "sonidera","aguinaldos","d26n4p04","bloqmayus",
+                "carter1","carter2","d26n2p01","d26n2p02","d26n2p03","d26n2p04",
+                "d26n2p05","d26n2p06","d26n2p07","d26n2p08","d26n2p09","d26n2p10","d26n2p11","d26n2p01",
+                "d26n2p12","d26n2p14","d26n2p15","d26n2p16","d26n2p17","d26n2p18","d26n2p19","d26n2p20",
+                 "d26n2p21","d26n4p05","descartado06","descartado07",
+                "descartado100","descartado13","descartado14","descartado17","descartado172","descartado18",
+                "dietaforaneo"]
 MAX_PAGINAS = 100
 
 AZUL, AMARILLO, ROJO, MARINO = "#1CA0D2", "#F8BA03", "#D21E1E", "#0A0E46"
