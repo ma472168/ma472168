@@ -58,7 +58,7 @@ Tributo;
 <!--LOL_END-->
 
 ## puro pinche cepece (club de programación competitiva)
-![CPC Judge](./cpc-card.svg)
+[![CPC Judge](./cpc-card.svg)](https://cpcjudge.com)
 
 ## 🌐 social links & profiles
 
