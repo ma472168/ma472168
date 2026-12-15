@@ -3,6 +3,7 @@ import json
 import math
 import os
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
@@ -48,6 +49,21 @@ def lista(url):
         if pagina >= min(data["total_pages"], MAX_PAGINAS):
             return objetos
         pagina += 1
+
+
+def mis_problemas(base, usuario, problemas):
+    """Problemas donde apareces como autor (la API solo lo dice uno por uno)."""
+    propios = []
+    for codigo, p in problemas.items():
+        try:
+            detalle = pedir(f"{base}/problem/{urllib.parse.quote(codigo)}")["object"]
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 404):  # problema sin acceso: se omite
+                continue
+            raise
+        if usuario in (detalle.get("authors") or []):
+            propios.append(p.get("name") or codigo)
+    return propios
 
 
 def num(valor):
@@ -114,17 +130,21 @@ def dona(x, y, datos, colores, centro, subtitulo, leyenda=200):
     return "".join(out)
 
 
-def tarjeta(usuario, envios, problemas):
+def tarjeta(usuario, envios, problemas, propios):
     resueltos = usuario.get("solved_problems") or []
     total = len(envios)
     veredictos = Counter(e.get("result") or "Otro" for e in envios)
     lenguajes = Counter(e.get("language") or "Otro" for e in envios)
     categorias = Counter(t for c in resueltos for t in problemas.get(c, {}).get("types", []))
 
+    # La imagen crece según cuántos problemas tuyos haya que listar
+    visibles = propios[:8]
+    alto = 860 + 26 * max(1, (len(visibles) + 1) // 2)
+
     s = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="780" viewBox="0 0 800 780" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="800" height="{alto}" viewBox="0 0 800 {alto}" '
         'font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">',
-        f'<rect x="0.5" y="0.5" width="799" height="779" rx="16" fill="#FFFFFF" stroke="{LINEA}"/>',
+        f'<rect x="0.5" y="0.5" width="799" height="{alto - 1}" rx="16" fill="#FFFFFF" stroke="{LINEA}"/>',
         f'<image x="40" y="34" width="170" height="58" href="data:image/png;base64,{LOGO}"/>',
         texto(236, 62, "CPC JUDGE", 11, GRIS, 600, espacio=2),
         texto(236, 94, corto(usuario.get("username", "-"), 18), 28, MARINO, 700),
@@ -168,6 +188,18 @@ def tarjeta(usuario, envios, problemas):
     if not recientes:
         s.append(texto(40, 658, "Sin envíos todavía", 12, GRIS))
 
+    # Problemas que subiste
+    s.append(linea(776))
+    s.append(titulo(40, 808, f"Problemas que he hecho :) ({len(propios)})"))
+    for i, nombre in enumerate(visibles):
+        x, y = 40 + (i % 2) * 370, 840 + (i // 2) * 26
+        s.append(f'<circle cx="{x + 6}" cy="{y - 4}" r="4" fill="{(AZUL, AMARILLO, ROJO)[i % 3]}"/>')
+        s.append(texto(x + 20, y, corto(nombre, 42)))
+    if not visibles:
+        s.append(texto(40, 840, "Ninguno todavía", 12, GRIS))
+    if len(propios) > len(visibles):
+        s.append(texto(760, 808, f"+{len(propios) - len(visibles)} más", 11, GRIS, ancla="end"))
+
     s.append("</svg>")
     return "\n".join(s)
 
@@ -179,8 +211,9 @@ def main():
     filtro = urllib.parse.urlencode({"user": usuario["username"]})
     envios = lista(f"{base}/submissions?{filtro}")
     problemas = {p["code"]: p for p in lista(f"{base}/problems")}
+    propios = mis_problemas(base, usuario["username"], problemas)
     with open(SALIDA, "w", encoding="utf-8") as f:
-        f.write(tarjeta(usuario, envios, problemas))
+        f.write(tarjeta(usuario, envios, problemas, propios))
 
 
 if __name__ == "__main__":

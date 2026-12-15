@@ -2,7 +2,7 @@ name: Actualizar stats de CPC Judge
 
 on:
   schedule:
-    - cron: "17 */6 * * *" # cada 6 horas
+    - cron: "17 9 * * *" # diario, 3:17 a.m. de Pachuca
   workflow_dispatch: # botón para correrlo a mano
 
 permissions:
