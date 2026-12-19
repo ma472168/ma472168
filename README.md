@@ -36,6 +36,13 @@ U0 Tributo() {
 Tributo;
 ```
 
+## portafolio
+
+<p align="center">
+  <a href="https://xenredda.me">
+    <img src="https://raw.githubusercontent.com/ma472168/ma472168portafolio/main/portafolio-card.svg" width="900" alt="Portafolio de Cesar">
+  </a>
+</p>
 
 ## 🎵 odio los wrapped
 <!--
@@ -60,71 +67,11 @@ Tributo;
 ## puro pinche cepece (club de programación competitiva)
 [![CPC Judge](./cpc-card.svg)](https://cpcjudge.com)
 
+
 ## 🌐 social links & profiles
 
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ma472168)
 [![LinkedIn](https://img.shields.io/badge/linkedin-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ma472168)
 [![Instagram](https://img.shields.io/badge/instagram-ff69b4?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ma472168)
-
----
-
-## 🧠 tech & tools
-
-```python
-coding_languages = ["python", "java", "c++", "javascript", "html", "css", "sql"]
-
-tools = [
-    "git", "github", "visual studio code", 
-    "mysql workbench", "virtualbox", 
-    "cisco packet tracer", "photoshop", 
-    "office suite"
-]
-```
-
----
-
-## 📚 education & certifications
-
-```python
-education = {
-    "high_school": "Technical Programming at CECyTEH",
-    "university": "Bachelor of CS at UAEH"
-}
-
-certifications = [
-    "CCNAv7: Introduction to Networks ✅",
-    "Linux Unhatched 🐧 (in progress)",
-    "CCNA: Security & Automation 🔐 (in progress)"
-]
-```
-
----
-
-## 🛠️ experience
-
-- 👨‍💻 **Community Service**: Web developer for the UAEH Planning Department for 400 hours (150/400)  
-- 🛠️ **Projects**: Static pages, Django apps, PDF → Excel data tools  
-- ⚔️ **Competitions**: Hackathons, CPC (competitive programming)  
-- 🧓 **Support**: Tech support to family and friends (you know the drill 😅)
-
----
-
-## ✨ skills & vibes
-
-| Skill              | Level             |
-|--------------------|------------------|
-| 💬 Communication   | 📈📈📈📈☆           |
-| 🤝 Teamwork        | 📈📈📈📈📈           |
-| 🧠 Problem solving | 📈📈📈📈☆           |
-| 🔄 Adaptability    | 📈📈📈📈📈           |
-
-
----
-
-## 🎮 hobbies & fun stuff
-
-```python
-hobbies = ["reading", "programming", "league of legends", "hbomax&netflix", "spotify"]
-```
 
 ---
