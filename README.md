@@ -44,17 +44,13 @@ Tributo;
   </a>
 </p>
 
-## 🎵 odio los wrapped
-<!--
+
+## 🎵 odio los wrapped &nbsp;·&nbsp; 🎬 y m hago el interesante pa ligar
+
 <p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=21twadhzytfno34khj6cv6ciq&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=21twadhzytfno34khj6cv6ciq&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=true&mode=dark&bar_color=53b14f&bar_color_cover=false" height="150" alt="spotify-profile"/>
-  </a>
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=21twadhzytfno34khj6cv6ciq" height="400" alt="recently-played"/>
-</p>
--->
-<p align="center">
-    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=21twadhzytfno34khj6cv6ciq&theme=spotify&count=10&width=670&radius=20">
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=21twadhzytfno34khj6cv6ciq&theme=spotify&count=10&width=670&radius=20" width="49%" align="top" alt="Escuchado recientemente en Spotify">
+  <a href="https://letterboxd.com/xenredda/">
+    <img src="https://raw.githubusercontent.com/ma472168/letterboxd-readme-github/main/letterboxd.svg" width="49%" align="top" alt="Mis últimas reseñas en Letterboxd">
   </a>
 </p>
 
