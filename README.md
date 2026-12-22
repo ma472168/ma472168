@@ -44,25 +44,36 @@ Tributo;
   </a>
 </p>
 
-
-## 🎵 odio los wrapped &nbsp;·&nbsp; 🎬 y m hago el interesante pa ligar
+## 🎬 lo último que vi
 
 <p align="center">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=21twadhzytfno34khj6cv6ciq&theme=spotify&count=10&width=670&radius=20" width="49%" align="top" alt="Escuchado recientemente en Spotify">
   <a href="https://letterboxd.com/xenredda/">
-    <img src="https://raw.githubusercontent.com/ma472168/letterboxd-readme-github/main/letterboxd.svg" width="49%" align="top" alt="Mis últimas reseñas en Letterboxd">
+    <img src="https://raw.githubusercontent.com/ma472168/letterboxd-readme-github/main/letterboxd.svg" width="620" alt="Mis últimas reseñas en Letterboxd">
+  </a>
+</p>
+
+## 🎵 odio los wrapped
+
+<p align="center">
+  <a href="https://open.spotify.com/user/21twadhzytfno34khj6cv6ciq?si=35c08909fa80447d/">
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=21twadhzytfno34khj6cv6ciq&theme=spotify&count=10&width=620&radius=20" width="620" alt="Escuchado recientemente en Spotify">  
   </a>
 </p>
 
 ## soy faker bro
 
-<!--LOL_START-->
-<p align="center"><img src="./lol-card.svg" width="900" alt="Mi perfil de League of Legends"></p>
-<!--LOL_END-->
+<p align="center">
+    <a href="https://op.gg/es/lol/summoners/lan/xenredda-meow">
+    <img src="./lol-card.svg" width="900" alt="Mi perfil de League of Legends">
+</p>
 
 ## puro pinche cepece (club de programación competitiva)
-[![CPC Judge](./cpc-card.svg)](https://cpcjudge.com)
 
+<p align="center">
+    <a href="cpcjudge.com">
+    <img src="./cpc-card.svg" width="900" alt="Mi perfil de League of Legends">
+    </a>
+</p>
 
 ## 🌐 social links & profiles
 
