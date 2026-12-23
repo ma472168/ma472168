@@ -39,11 +39,12 @@
 │                                                                        │  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 └────────────────────────────────────────────────────────────────────────┘
 ```
+
+<!--
 # 👋 hey there, i'm cesar!
 
 ```bash
 cesarin@lamaleducada2gbram:~$ cowsay "ey q ubo" | lolcat
-```
 
 ```python
 # ma472168.py
@@ -76,6 +77,7 @@ U0 Tributo() {
 }
 Tributo;
 ```
+-->
 
 ## portafolio
 
