@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://xenredda.me">
+    <img src="./main.svg">
+  </a>
+</p>
+<!--
 ```text
 ┌────────────────────────────────────────────────────────────────────────┐
 │ cesarin@lamaleducada2gbram  ~  [session: active]                       │
@@ -40,7 +46,7 @@
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
-<!--
+
 # 👋 hey there, i'm cesar!
 
 ```bash
