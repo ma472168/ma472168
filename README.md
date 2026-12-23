@@ -1,15 +1,18 @@
+# hi! im cesar
 <p align="center">
   <a href="https://xenredda.me">
     <img src="./main.svg">
   </a>
 </p>
+
+
 <!--
 ```text
 ┌────────────────────────────────────────────────────────────────────────┐
 │ cesarin@lamaleducada2gbram  ~  [session: active]                       │
 ├────────────────────────────────────────────────────────────────────────┤
 │                                                                        │
-│ $ cowsay "ey q ubo aki cesarin" | lolcat                               │
+│ $ cowsay "www.xenredda.me" | lolcat                                    │
 │                                                                        │
 │ $ cat ma472168.py                                                      │  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 │ class ma472168:                                                        │  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣶⣶⣶⣿⣿⣿⣿⣿⣿⣶⣦⣤⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -83,17 +86,17 @@ U0 Tributo() {
 }
 Tributo;
 ```
--->
 
-## portafolio
+# portafolio
 
 <p align="center">
   <a href="https://xenredda.me">
     <img src="https://raw.githubusercontent.com/ma472168/ma472168portafolio/main/portafolio-card.svg" width="900" alt="Portafolio de Cesar">
   </a>
 </p>
+-->
 
-## 🎬 lo último que vi
+## 🎬 m hago el interesante 
 
 <p align="center">
   <a href="https://letterboxd.com/xenredda/">
